@@ -1,0 +1,13 @@
+{
+  "name": "yuva-relay",
+  "version": "1.0.0",
+  "description": "Yuva uçtan uca şifreli anlık bağlantı aktarıcısı (sıfır bağımlılık)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test server.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
